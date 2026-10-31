@@ -16,7 +16,7 @@
 [![My Skills](https://skillicons.dev/icons?i=react,nextjs,nodejs,express,linux,postgresql,docker,git)](https://skillicons.dev)
 
 ### Learning Milestones
-[![My Skills](https://skillicons.dev/icons?i=cs,go,spring,dotnet,nest,fastapi,angular,pytorch,sklearn)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=cs,go,spring,dotnet,nest,fastapi,angular,aws,azure,pytorch)](https://skillicons.dev)
 
 ## Experience
 
