@@ -21,22 +21,14 @@
 ## Experience
 
 ### Software Quality Assurance Tester | Biggest Lab | May 2024 - Present
-- Working mainly as a Software Tester on the company's product and other contracted projects, tackling different types of software platform ranging from AI Chatbot, object storage system with Knowledge base AI and MCP integration, Gamified Ed-tech platform to Options market analysis platform. 
+- Work primarily as a **Software Tester** on the company’s core product and contracted projects, covering AI chatbots, object storage systems with AI-powered knowledge bases and MCP integrations, gamified EdTech platforms, and options market analysis platforms. **Responsible** for **leading** the design, development, and maintenance of comprehensive test cases and scenarios based on product requirements, specifications, and user flows, ensuring coverage of functional requirements, critical user journeys, edge cases, and regression flows while identifying potential risks and quality issues. 
 
 ### Game Tester Intern | BiggestFan Productions | Feb - May 2022
-- Working as a beta tester for CryptoKnights, a real-time fighting card game that allows in-game assets to be transferred between the game and blockchains for assets like cryptocurrencies (RUBY) and NFTs (Knights, Cards and more). I focused on exploratory testing, supported UAT, regression testing, conducting game demos for stakeholders and making test cases scenarios and reports.
+- Worked as a **Beta Tester** for CryptoKnights, a real-time card-based fighting game integrating blockchain-based assets, including ERC-20 RUBY tokens and ERC-721 NFTs. **Responsible** for performing exploratory and regression testing, supporting UAT activities, developing test cases, test scenarios, and test reports, and conducting game demonstrations for stakeholders.
 
 ## Project
 
-### Personal Project 
-
-### [KickIn](https://github.com/bbxndg) - Under going
-
-### [X](https://github.com/bbxndg) - Blocked by `KickIn`
-
----
-
-### University Project 
+### [KickIn](https://github.com/bbxndg) 
 
 ### [Toktickit](https://github.com/bbxndg/Toktickit)
 - A production-ready full-stack IT Service Desk ticketing application.
