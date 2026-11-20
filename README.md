@@ -28,7 +28,13 @@
 
 ## Project
 
-### [KickIn](https://github.com/bbxndg) 
+### [KickIn](https://github.com/bbxndg/KickIn)
+- A web application designed to organize casual sports matches across multiple sports, manage participants and attendance, split venue costs, and track individual payment status.
+- **Tech**: TypeScript, Node.js, NestJS, Express, and Jest with alternative Backend Service of Go (Fiber v3), GORM, PostgreSQL.
+
+### [DineQueue](https://github.com/bbxndg/DineQueue)
+- A full-stack restaurant waitlist application with role-based access, customer queue tracking, and host queue management, deployed on Google Cloud Run.
+- **Tech:** Next.js, TypeScript, Tailwind CSS, Go (Fiber v3), GORM, PostgreSQL, Docker, GitHub Actions, and Google Cloud.
 
 ### [Toktickit](https://github.com/bbxndg/Toktickit)
 - A production-ready full-stack IT Service Desk ticketing application.
