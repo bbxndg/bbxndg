@@ -50,5 +50,5 @@
 
 ## Contact
 
-- **Email:** [benjamin16.2548@gmail.com](mailto:bengarforth.tech@gmail.com)  
+- **Email:** [bengarforth.tech@gmail.com](mailto:bengarforth.tech@gmail.com)  
 - **LinkedIn:** [Benjamin Garforth](https://www.linkedin.com/in/benjamin-garforth-/)
