@@ -13,7 +13,7 @@
 [![My Skills](https://skillicons.dev/icons?i=typescript,javascript,python,java)](https://skillicons.dev)
 
 ### Frameworks & Tools
-[![My Skills](https://skillicons.dev/icons?i=react,nextjs,nodejs,express,linux,postgresql,docker,git)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=react,nextjs,nodejs,express,linux,postgresql,docker,git,gcp)](https://skillicons.dev)
 
 ### Learning Milestones
 [![My Skills](https://skillicons.dev/icons?i=cs,go,spring,dotnet,nest,fastapi,angular,aws,azure,pytorch)](https://skillicons.dev)
